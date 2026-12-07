@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calígula Store 💐 — Assinaturas, Packs e IA</title>
+<meta name="description" content="Calígula Store: assinaturas baratas, packs e inteligência artificial. ChatGPT, Canva, Spotify, YouTube Premium e muito mais. Entrega rápida, Pix na hora.">
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f0a1e;color:#f5f2ff}
+header{background:linear-gradient(135deg,#6d28d9,#a21caf,#dc2626);padding:32px 16px 24px;text-align:center}
+header h1{margin:0;font-size:32px} header p{margin:8px 0 0;opacity:.95}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.badges span{background:rgba(255,255,255,.18);padding:6px 12px;border-radius:999px;font-size:13px}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
+.search{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #3b2a63;background:#1c1433;color:#fff;font-size:16px;margin:8px 0 14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{padding:9px 14px;border-radius:999px;border:1px solid #6d28d9;background:transparent;color:#e9d5ff;cursor:pointer;font-size:14px}
+.filters button.active{background:#7c3aed;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#1c1433;border:1px solid #33245c;border-radius:16px;padding:16px;display:flex;flex-direction:column}
+.card .icon{font-size:28px} .tag{font-size:12px;color:#c4b5fd;margin:8px 0}
+.card h3{margin:0 0 10px;font-size:16px;line-height:1.35;min-height:44px}
+.price{font-size:22px;font-weight:800;margin:0 0 12px;color:#fbbf24}
+.buy{display:block;text-align:center;background:#22c55e;color:#04120a;font-weight:800;text-decoration:none;padding:12px;border-radius:12px}
+.buy:hover{background:#4ade80} .note{font-size:12px;color:#a89cc9;margin:10px 0 0;text-align:center}
+.empty{display:none;text-align:center;color:#a89cc9;padding:32px}
+footer{text-align:center;color:#a89cc9;padding:24px 16px;font-size:13px;line-height:1.6}
+footer a{color:#e9d5ff}
+.how{background:#1c1433;border:1px solid #33245c;border-radius:16px;padding:16px;margin:0 0 20px}
+.how h2{margin:0 0 8px;font-size:18px} .how ol{margin:0;padding-left:20px;line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+<h1>💐 Calígula Store</h1>
+<p>Assinaturas, packs e inteligência artificial — barato, rápido e no Pix.</p>
+<div class="badges"><span>⚡ Entrega rápida</span><span>💳 Pix na hora</span><span>🛡️ Compra segura na Basefy</span></div>
+</header>
+<main>
+<div class="how">
+<h2>Como comprar</h2>
+<ol>
+<li>Escolhe o produto e toca em <b>Comprar</b>.</li>
+<li>Você vai para a página do produto na Basefy, onde finaliza com segurança.</li>
+<li>Pagamento via Pix (PushinPay) — em breve o checkout direto aqui na loja.</li>
+</ol>
+<p style="margin:10px 0 0">Também no Instagram: <a href="https://www.instagram.com/caligulabasefy/" target="_blank" rel="noopener">@caligulabasefy</a> • Basefy: <a href="https://basefy.io/perfil/caligula" target="_blank" rel="noopener">basefy.io/perfil/caligula</a></p>
+</div>
+<input class="search" id="search" type="search" placeholder="Buscar: ChatGPT, Canva, Spotify, pack...">
+<div class="filters" id="filters">
+<button class="active" data-filter="Todos">Todos (51)</button>
+<button data-filter="Assinaturas">Assinaturas</button>
+<button data-filter="Inteligência Artificial">Inteligência Artificial</button>
+<button data-filter="Packs">Packs</button>
+<button data-filter="Ferramentas">Ferramentas</button>
+</div>
+<div class="grid" id="grid">
+<article class="card" data-cat="Packs" data-title="pack de vídeos virais — fails hilários">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>PACK DE VÍDEOS VIRAIS — FAILS HILÁRIOS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/pack-de-videos-virais-fails-hilarios-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="pack infantil — 5.000 vídeos">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>PACK INFANTIL — 5.000 VÍDEOS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/pack-infantil-5-000-videos-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="spotify premium – 3 meses | link de ativação">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>Spotify Premium – 3 Meses | Link de Ativação</h3>
+      <p class="price">R$ 10,90</p>
+      <a class="buy" href="https://basefy.io/p/spotify-premium-3-meses-link-de-ativacao-7" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="membros discord">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>Membros Discord</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/membros-discord-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="+20 livros sobre riqueza e mentalidade">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>+20 Livros sobre Riqueza e Mentalidade</h3>
+      <p class="price">R$ 9,90</p>
+      <a class="buy" href="https://basefy.io/p/20-livros-sobre-riqueza-e-mentalidade-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="pack +100 figurinhas para stories — empreendedores">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>PACK +100 FIGURINHAS PARA STORIES — EMPREENDEDORES</h3>
+      <p class="price">R$ 6,90</p>
+      <a class="buy" href="https://basefy.io/p/pack-100-figurinhas-para-stories-empreendedores-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="mega pack de materiais digitais">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>MEGA PACK DE MATERIAIS DIGITAIS</h3>
+      <p class="price">R$ 5,99</p>
+      <a class="buy" href="https://basefy.io/p/mega-pack-de-materiais-digitais-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="+50 mil packs de vídeos virais">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>+50 MIL PACKS DE VÍDEOS VIRAIS</h3>
+      <p class="price">R$ 10,90</p>
+      <a class="buy" href="https://basefy.io/p/50-mil-packs-de-videos-virais-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="youtube premium">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>YOUTUBE PREMIUM</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/youtube-premium" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="canva pro">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>Canva PRO</h3>
+      <p class="price">R$ 6,50</p>
+      <a class="buy" href="https://basefy.io/p/canva-pro-4" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="+50k cortes/vídeos vírais de todos os tipos pronto para postar!">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>+50K CORTES/VÍDEOS VÍRAIS DE TODOS OS TIPOS PRONTO PARA POSTAR!</h3>
+      <p class="price">R$ 7,90</p>
+      <a class="buy" href="https://basefy.io/p/menor-preco-50k-cortes-videos-virais-de-todos-os-tipos-pronto-para-postar-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="440 cortes infantis - conteúdo divertido">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>440 Cortes Infantis - Conteúdo Divertido</h3>
+      <p class="price">R$ 5,00</p>
+      <a class="buy" href="https://basefy.io/p/440-cortes-infantis-conteudo-divertido" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="+600 vídeos virais de objetos falantes - reels, tiktok e shorts">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>+600 Vídeos Virais de Objetos Falantes - Reels, TikTok e Shorts</h3>
+      <p class="price">R$ 5,00</p>
+      <a class="buy" href="https://basefy.io/p/600-videos-virais-de-objetos-falantes-reels-tiktok-e-shorts" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="480 vídeos musas do tiktok dançando - conteúdo viral">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>480 Vídeos Musas do TikTok Dançando - Conteúdo Viral</h3>
+      <p class="price">R$ 6,49</p>
+      <a class="buy" href="https://basefy.io/p/480-videos-musas-do-tiktok-dancando-conteudo-viral-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="420 cortes de gatos virais - vídeos p/ tiktok, reels e shorts">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>420 Cortes de Gatos Virais - Vídeos p/ TikTok, Reels e Shorts</h3>
+      <p class="price">R$ 5,00</p>
+      <a class="buy" href="https://basefy.io/p/420-cortes-de-gatos-virais-videos-p-tiktok-reels-e-shorts" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="pack +2.000 vídeos das novelinhas de frutas virais">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>PACK +2.000 Vídeos das Novelinhas de Frutas Virais</h3>
+      <p class="price">R$ 7,00</p>
+      <a class="buy" href="https://basefy.io/p/pack-2-000-videos-das-novelinhas-de-frutas-virais-3" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="canva pro - no seu e-mail">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>CANVA PRO - NO SEU E-MAIL</h3>
+      <p class="price">R$ 6,00</p>
+      <a class="buy" href="https://basefy.io/p/canva-pro-no-seu-e-mail-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="capcut pro + canva pro - individual">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>CAPCUT PRO + CANVA PRO - INDIVIDUAL</h3>
+      <p class="price">R$ 8,50</p>
+      <a class="buy" href="https://basefy.io/p/capcut-pro-canva-pro-individual-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="ads paro mensal (encotre ofertas escaladas)">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>ADS PARO MENSAL (ENCOTRE OFERTAS ESCALADAS)</h3>
+      <p class="price">R$ 6,00</p>
+      <a class="buy" href="https://basefy.io/p/ads-paro-mensal-encotre-ofertas-escaladas-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="youtube + yt music premium - individual">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>YOUTUBE + YT MUSIC PREMIUM - INDIVIDUAL</h3>
+      <p class="price">R$ 8,50</p>
+      <a class="buy" href="https://basefy.io/p/youtube-yt-music-premium-individual-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="scripts magnéticos para vender muito por mensagens">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>SCRIPTS MAGNÉTICOS PARA VENDER MUITO POR MENSAGENS</h3>
+      <p class="price">R$ 6,90</p>
+      <a class="buy" href="https://basefy.io/p/scripts-magneticos-para-vender-muito-por-mensagens-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="arsenal do marketing | 2.000 comandos para chat gpt">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>ARSENAL DO MARKETING | 2.000 COMANDOS PARA CHAT GPT</h3>
+      <p class="price">R$ 7,90</p>
+      <a class="buy" href="https://basefy.io/p/arsenal-do-marketing-2-000-comandos-para-chat-gpt-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="gerador de comentários redes sociais">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>GERADOR DE COMENTÁRIOS REDES SOCIAIS</h3>
+      <p class="price">R$ 7,90</p>
+      <a class="buy" href="https://basefy.io/p/gerador-de-comentarios-redes-sociais-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="mega pack capcut pro 2026 | efeitos e áudios atuais reels tiktok e vlogs">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>MEGA PACK CAPCUT PRO 2026 | EFEITOS E ÁUDIOS ATUAIS REELS TIKTOK E VLOGS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/mega-pack-capcut-pro-2026-efeitos-e-audios-atuais-reels-tiktok-e-vlogs-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="o cofre secreto de ferramentas e sites do mercado digital | copy, design, seo, tráfego e vendas">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>O COFRE SECRETO DE FERRAMENTAS E SITES DO MERCADO DIGITAL | COPY, DESIGN, SEO, TRÁFEGO E VENDAS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/o-cofre-secreto-de-ferramentas-e-sites-do-mercado-digital-copy-design-seo-trafego-e-vendas-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="maior biblioteca de cortes virais do brasil | filmes, séries, podcasts, animes e muito mais">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>MAIOR BIBLIOTECA DE CORTES VIRAIS DO BRASIL | FILMES, SÉRIES, PODCASTS, ANIMES E MUITO MAIS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/maior-biblioteca-de-cortes-virais-do-brasil-filmes-series-podcasts-animes-e-muito-mais-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="5.000 comandos de ia para editar fotos no chatgpt | crie imagens profissionais sem complicação">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>5.000 COMANDOS DE IA PARA EDITAR FOTOS NO CHATGPT | CRIE IMAGENS PROFISSIONAIS SEM COMPLICAÇÃO</h3>
+      <p class="price">R$ 7,90</p>
+      <a class="buy" href="https://basefy.io/p/5-000-comandos-de-ia-para-editar-fotos-no-chatgpt-crie-imagens-profissionais-sem-complicacao-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="+1.200 grupos de whatsapp | divulgação, networking, vendas e oportunidades">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>+1.200 GRUPOS DE WHATSAPP | DIVULGAÇÃO, NETWORKING, VENDAS E OPORTUNIDADES</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/1-200-grupos-de-whatsapp-divulgacao-networking-vendas-e-oportunidades-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="biblioteca viral + frutas falantes | +22.000 vídeos">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>BIBLIOTECA VIRAL + FRUTAS FALANTES | +22.000 VÍDEOS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/biblioteca-viral-frutas-falantes-22-000-videos-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Packs" data-title="biblioteca de cortes virais de gta vi +2.200 vídeos para reels tiktok shorts">
+      <div class="icon">🎬</div>
+      <span class="tag">Packs</span>
+      <h3>BIBLIOTECA DE CORTES VIRAIS DE GTA VI +2.200 VÍDEOS PARA REELS TIKTOK SHORTS</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/biblioteca-de-cortes-virais-de-gta-vi-2-200-videos-para-reels-tiktok-shorts-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="canva pro - 1 mês (promoção)">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>CANVA PRO - 1 MÊS (PROMOÇÃO)</h3>
+      <p class="price">R$ 6,99</p>
+      <a class="buy" href="https://basefy.io/p/canva-pro-1-mes-promocao-5" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="kling ai – 65 créditos | geração de vídeos com ia">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>Kling AI – 65 Créditos | Geração de Vídeos com IA</h3>
+      <p class="price">R$ 10,90</p>
+      <a class="buy" href="https://basefy.io/p/kling-ai-65-creditos-geracao-de-videos-com-ia-4" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="ia com seu rosto em tempo real | guia completo">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>IA com Seu Rosto em Tempo Real | Guia Completo</h3>
+      <p class="price">R$ 9,90</p>
+      <a class="buy" href="https://basefy.io/p/ia-com-seu-rosto-em-tempo-real-guia-completo-6" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="muse ai — 31 bilhões de tokens | conta pronta">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>Muse AI — 31 Bilhões de Tokens | Conta Pronta</h3>
+      <p class="price">R$ 9,90</p>
+      <a class="buy" href="https://basefy.io/p/muse-ai-31-bilhoes-de-tokens-conta-pronta-4" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="canva edu pro — 1 ano">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>Canva EDU Pro — 1 Ano</h3>
+      <p class="price">R$ 6,90</p>
+      <a class="buy" href="https://basefy.io/p/canva-edu-pro-1-ano-3" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="capcut pro – 7 dias | garantia completa">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>CapCut Pro – 7 Dias | Garantia Completa</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/capcut-pro-7-dias-garantia-completa-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="lek do black 2.0 original">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>LEK DO BLACK 2.0 ORIGINAL</h3>
+      <p class="price">R$ 5,90</p>
+      <a class="buy" href="https://basefy.io/p/lek-do-black-2-0-original-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="perplexity pro - claude sonect - sonar - gemini - grok e chat gpt">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>PERPLEXITY PRO - CLAUDE SONECT - SONAR - GEMINI - GROK E CHAT GPT</h3>
+      <p class="price">R$ 10,90</p>
+      <a class="buy" href="https://basefy.io/p/perplexity-pro-claude-sonect-sonar-gemini-grok-e-chat-gpt-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="chat gpt-5 premium (plano go)">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>CHAT GPT-5 PREMIUM (PLANO GO)</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/chat-gpt-5-premium-plano-go-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="conta nord vpn - 30 dias">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>CONTA NORD VPN - 30 DIAS</h3>
+      <p class="price">R$ 7,90</p>
+      <a class="buy" href="https://basefy.io/p/conta-nord-vpn-30-dias-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Ferramentas" data-title="kalodata profissional (conta privada) tiktok shop - 30 dias">
+      <div class="icon">🛠️</div>
+      <span class="tag">Ferramentas</span>
+      <h3>Kalodata Profissional (Conta Privada) Tiktok Shop - 30 Dias</h3>
+      <p class="price">R$ 5,90</p>
+      <a class="buy" href="https://basefy.io/p/kalodata-profissional-conta-privada-tiktok-shop-30-dias-3" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="apple tv plus + brinde - 30 dias">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>APPLE TV PLUS + BRINDE - 30 DIAS</h3>
+      <p class="price">R$ 5,90</p>
+      <a class="buy" href="https://basefy.io/p/apple-tv-plus-brinde-30-dias-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="paramount plus">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>PARAMOUNT PLUS</h3>
+      <p class="price">R$ 4,90</p>
+      <a class="buy" href="https://basefy.io/p/paramount-plus-3" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="crunchyroll mega fan + brindes">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>CRUNCHYROLL MEGA FAN + BRINDES</h3>
+      <p class="price">R$ 5,00</p>
+      <a class="buy" href="https://basefy.io/p/crunchyroll-mega-fan-brindes-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="hbo max (mensal)">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>HBO MAX (MENSAL)</h3>
+      <p class="price">R$ 4,90</p>
+      <a class="buy" href="https://basefy.io/p/hbo-max-mensal-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="duolingo premium super">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>DUOLINGO PREMIUM SUPER</h3>
+      <p class="price">R$ 5,50</p>
+      <a class="buy" href="https://basefy.io/p/duolingo-premium-super-2" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="windows 11 2025">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>WINDOWS 11 2025</h3>
+      <p class="price">R$ 6,00</p>
+      <a class="buy" href="https://basefy.io/p/windows-11-2025" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="perplexity pro | 30 dias">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>Perplexity Pro | 30 Dias</h3>
+      <p class="price">R$ 8,90</p>
+      <a class="buy" href="https://basefy.io/p/perplexity-pro-30-dias-3" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="deezer premium 30 dias">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>DEEZER PREMIUM 30 dias</h3>
+      <p class="price">R$ 5,00</p>
+      <a class="buy" href="https://basefy.io/p/deezer-premium-30-dias" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Assinaturas" data-title="disney plus + globo play">
+      <div class="icon">📺</div>
+      <span class="tag">Assinaturas</span>
+      <h3>DISNEY PLUS + Globo PLAY</h3>
+      <p class="price">R$ 7,80</p>
+      <a class="buy" href="https://basefy.io/p/disney-plus-gl0bo-play" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+<article class="card" data-cat="Inteligência Artificial" data-title="chat gpt-5">
+      <div class="icon">🤖</div>
+      <span class="tag">Inteligência Artificial</span>
+      <h3>CHAT GPT-5</h3>
+      <p class="price">R$ 11,00</p>
+      <a class="buy" href="https://basefy.io/p/chat-gpt-5-4" target="_blank" rel="noopener">Comprar 💐</a>
+      <p class="note">Pagamento via Pix • Entrega manual</p>
+    </article>
+</div>
+<p class="empty" id="empty">Nada encontrado com essa busca. Tenta outro termo.</p>
+</main>
+<footer>
+Preços conferidos em 07/12/2026 no perfil Calígula na Basefy — 51 produtos no ar.<br>
+Os demais anúncios da conta ainda estão em análise na Basefy e entram aqui quando forem aprovados.<br>
+Calígula Store 💐 • basefy.io/perfil/caligula
+</footer>
+<script>
+const search=document.getElementById('search'), grid=document.getElementById('grid'), empty=document.getElementById('empty');
+let cat='Todos';
+function apply(){
+  const q=search.value.toLowerCase().trim(); let n=0;
+  document.querySelectorAll('.card').forEach(c=>{
+    const ok=(cat==='Todos'||c.dataset.cat===cat) && (!q || c.dataset.title.includes(q));
+    c.style.display=ok?'':'none'; if(ok) n++;
+  });
+  empty.style.display=n?'none':'block';
+}
+search.addEventListener('input',apply);
+document.getElementById('filters').addEventListener('click',e=>{
+  if(e.target.tagName!=='BUTTON') return;
+  document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+  e.target.classList.add('active'); cat=e.target.dataset.filter; apply();
+});
+</script>
+</body>
+</html>
